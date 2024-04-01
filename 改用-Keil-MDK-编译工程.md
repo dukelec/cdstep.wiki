@@ -33,7 +33,7 @@
 
 ![07](https://github.com/dukelec/cdstep/assets/4454365/c0e372b3-e7b4-445e-80b8-85eb3f35dae9)
 
-头文件搜寻路径添加后如下：
+头文件搜寻路径添加后如下（从 usr 开始为手动添加，添加的路径斜线原本为 \，我统一修改为 /，可以不用修改）：
 
 ![08](https://github.com/dukelec/cdstep/assets/4454365/ba659fd2-089f-4413-a4d9-90e9b6ead812)
 
