@@ -91,7 +91,7 @@ end 是 gcc 连接脚本中定义的，改为 MDK 工程后就找不到了，先
 
 基于此 git 库 24aa108 版本代码做转换操作，STM32CubeMX 版本为 6.11.0, STM32G0 MCU Package 固件版本 1.6.2
 
-（建议使用和 Makefile 工程相同的固件库进行 MDK 工程转换操作，或者先升级 Makefile 工程的代码库。）
+（建议使用和 Makefile 工程相同的固件库版本进行 MDK 工程转换操作，或者先升级 Makefile 工程的代码库。）
 
 打包下载（部分修改未提交至本地 git 库）：
 
