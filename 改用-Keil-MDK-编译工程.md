@@ -23,7 +23,7 @@
 
 ![05](https://github.com/dukelec/cdstep/assets/4454365/1a243e00-858e-440a-b766-52c01b54d923)
 
-3. 使用 Keil MDK 打开生成的 MDK 工程
+3. 使用 Keil MDK 打开生成的 MDK 工程（本文使用的 MDK 版本为 V5.35）
 
 先修改图中的 3 个地方，其中 ROM 地址是按照 fw 固件做的修改，如果是 bl 固件，则要填写 bl 的地址和范围：
 
