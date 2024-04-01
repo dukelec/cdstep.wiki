@@ -1,5 +1,7 @@
 如果需要使用 Keil MDK 环境编译和开发代码，可以参考本文进行转换，或者直接下载转好的 MDK 工程。
 
+除了此项目，其它项目也可以参考此文进行转换。
+
 1. 使用 STM32CubeMX 打开 Cube 工程，修改输出工程，由 Makefile 工程改为 MDK 工程，版本选择 V5 最新：
 
 ![02](https://github.com/dukelec/cdstep/assets/4454365/15c4f44c-a6ee-4202-b5b0-a0e5fb163fd0)
@@ -84,3 +86,13 @@ end 是 gcc 连接脚本中定义的，改为 MDK 工程后就找不到了，先
 ![20](https://github.com/dukelec/cdstep/assets/4454365/e1db31ac-3b78-4389-bbbf-df62deec5276)
 
 至此，固件可以正常运行。
+
+7. 已经转换好的 MDK 工程打包
+
+基于此 git 库 24aa108 版本代码做转换操作，STM32CubeMX 版本为 6.11.0, STM32G0 MCU Package 固件版本 1.6.2
+
+（建议使用和 Makefile 工程相同的固件库进行 MDK 工程转换操作，或者先升级 Makefile 工程的代码库。）
+
+打包下载（部分修改未提交至本地 git 库）：
+
+[cdstep_mdk.zip](https://github.com/dukelec/cdstep/files/14827139/cdstep_mdk.zip)
