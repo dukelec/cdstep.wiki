@@ -11,6 +11,11 @@ RS-485 插头型号: Molex 5264 (4 pin)
 git clone --recurse-submodules https://github.com/dukelec/cdstep.git
 ```
 
+## 工作框图
+
+![block_diagram](https://github.com/dukelec/cdstep/assets/4454365/f7848bda-1890-4db6-85aa-756352d16730)
+
+
 ## 图形配置工具
 
 CDBUS GUI Tool: https://github.com/dukelec/cdbus_gui
