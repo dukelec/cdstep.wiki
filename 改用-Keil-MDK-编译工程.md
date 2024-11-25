@@ -53,7 +53,7 @@
 
 5. 尝试编译，解决编译错误
 
-直接屏蔽找不到的头文件：
+直接屏蔽找不到的头文件：（最新代码已经默认去掉了这个头文件）
 
 ![13](https://github.com/dukelec/cdstep/assets/4454365/2748c498-001e-4bfa-97a1-bf672be68c3e)
 
@@ -61,7 +61,7 @@ SW_VER 没有定义（原本是 Makefile 传入的字符串），临时直接修
 
 ![14](https://github.com/dukelec/cdstep/assets/4454365/a324e09e-5103-4347-97fe-2e4253943962)
 
-注释掉报错的 file 相关判断：
+注释掉报错的 file 相关判断：（最新代码已经去掉了这些判断）
 
 ![15](https://github.com/dukelec/cdstep/assets/4454365/e5a50def-9643-4d3d-b480-3e8d7568ddb3)
 
