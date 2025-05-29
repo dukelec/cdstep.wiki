@@ -43,7 +43,7 @@ CDBUS GUI Tool: https://github.com/dukelec/cdbus_gui
 
 上电后，先往 `state` 写 1，然后往 `tc_pos` 写入目标位置 ，步进电机便会转动。
 
-![cdbus_gui](https://github.com/dukelec/cdstep/assets/4454365/c026813b-37d2-49bc-9178-8e90db799024)
+![cdbus_gui](https://github.com/user-attachments/assets/f7345e75-7b43-4025-9e2f-05599585aa5a)
 
 
 修改配置后，往 `save_conf` 写 1 保存配置到 flash。  
